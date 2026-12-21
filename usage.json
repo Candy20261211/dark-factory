@@ -1,0 +1,49 @@
+{
+  "factory": "dark-factory",
+  "generated_at": "2026-12-21T17:41:52.726241+00:00",
+  "agents": {
+    "lynx": {
+      "id": "fc2489fa-6c63-4af5-a671-bbfe4dce283a",
+      "handle": "candydeng468/lynx",
+      "role": "lead seat — plans and coordinates"
+    },
+    "echo": {
+      "id": "5b9ef896-e1b0-43a8-8bc0-9b50eefb36bf",
+      "handle": "candydeng468/echo",
+      "role": "builder seat — implements stage-1"
+    },
+    "ellis": {
+      "id": "27085dce-c75c-4d52-bf9d-8f2647547677",
+      "handle": "candydeng468/ellis",
+      "role": "verifier seat — independent checks"
+    }
+  },
+  "band_room": {
+    "room_id": "92af26ca-7cb8-425a-8417-28e534282ce5",
+    "messages": 5,
+    "window": "2026-12-21 03:02:50 → 04:04:32 UTC",
+    "notes": "dispatch, handoffs, and final verdict exchanged through BAND"
+  },
+  "coding_sessions": {
+    "sessions": 14,
+    "messages": 93,
+    "days": 3,
+    "total_cost_usd": 3.29,
+    "avg_cost_per_day_usd": 1.1,
+    "tokens": {
+      "input_k": 178,
+      "output_k": 49.5,
+      "cache_read_m": 2.2,
+      "cache_write_k": 404.0
+    },
+    "tool_usage": {
+      "bash": 45,
+      "read": 7,
+      "write": 3,
+      "todowrite": 2,
+      "edit": 1,
+      "band_room_messages": 10
+    }
+  },
+  "model": "open-weight model via OpenCode"
+}
